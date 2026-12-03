@@ -1,0 +1,83 @@
+{
+  "name": "أبو تركي",
+  "tiktok": "bass.37",
+  "folders": [
+    {
+      "slug": "identities",
+      "title": "هويات",
+      "description": "شعار أبو تركي وملف الهوية وتطبيقاتها.",
+      "works": [
+        {
+          "slug": "brand-system",
+          "title": "هوية أبو تركي",
+          "description": "ملف الهوية: الشعار المعتمد 1b، مع النسخة العربية والنسخة الهندسية.",
+          "cover": "cover.png",
+          "file": "1b-abu-turki-english.pdf",
+          "example": false
+        },
+        {
+          "slug": "calling-card",
+          "title": "بطاقة شخصية",
+          "description": "بطاقة بهوية أبو تركي وحساب bass.37 لتيك توك وإنستقرام.",
+          "cover": "cover.jpg",
+          "file": "card.png",
+          "example": false
+        }
+      ]
+    },
+    {
+      "slug": "designs",
+      "title": "تصاميم",
+      "description": "بوستات وستوري وبانر وملصق.",
+      "works": [
+        {
+          "slug": "ai-era-post",
+          "title": "بوست عصر الذكاء الاصطناعي",
+          "description": "تصميم مربع للمنصات، بهوية أبو تركي وأسلوب بصري لعصر الذكاء الاصطناعي.",
+          "cover": "cover.jpg",
+          "file": "",
+          "example": false
+        },
+        {
+          "slug": "ai-era-story",
+          "title": "ستوري عصر الذكاء الاصطناعي",
+          "description": "ستوري عمودي للمنصات، بنفس الهوية والأسلوب.",
+          "cover": "cover.jpg",
+          "file": "",
+          "example": false
+        },
+        {
+          "slug": "banner",
+          "title": "بانر",
+          "description": "بانر عريض بهوية أبو تركي، صالح للغلاف أو الواجهات.",
+          "cover": "cover.jpg",
+          "file": "",
+          "example": false
+        },
+        {
+          "slug": "poster",
+          "title": "ملصق",
+          "description": "ملصق تعريفي بالشعار الهندسي والاسم والحساب.",
+          "cover": "cover.png",
+          "file": "",
+          "example": false
+        }
+      ]
+    },
+    {
+      "slug": "content",
+      "title": "محتوى",
+      "description": "أدلة وأعمال محتوى حرّرها أبو تركي.",
+      "works": [
+        {
+          "slug": "ai-video-guide",
+          "title": "دليل فيديو الذكاء الاصطناعي",
+          "description": "دليل عملي حرّره وجمعه أبو تركي، من الفكرة إلى الفيديو، مع ملف PDF للعرض.",
+          "cover": "cover.jpg",
+          "file": "guide.pdf",
+          "example": false
+        }
+      ]
+    }
+  ]
+}
