@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#FEFAF3"/>
+  <g transform="translate(-45.097 -27.864) scale(0.075253)">
+    <path id="Alif_body" fill="#272E36" fill-rule="nonzero" d="M1069.02,470.2L1004.32,523.16L1004.32,548.35L1039.1,583.14L1004.32,617.92L1004.32,734.44L980.7,769.36L980.7,1120.2L1069.02,1030.02Z"/>
+<path id="Alif_hamza_diamond" fill="#467675" fill-rule="nonzero" d="M1001.88,560.23L978.98,583.14L1001.88,606.04L1024.79,583.14Z"/>
+  </g>
+</svg>
